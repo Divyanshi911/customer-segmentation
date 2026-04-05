@@ -34,9 +34,9 @@ using clustering and classification models.
 ### Classification (on KMeans labels)
 | Model | Accuracy | F1 Score |
 |-------|----------|----------|
-| Random Forest | -- | -- |
-| KNN | -- | -- |
-| SVM | -- | -- |
+| Random Forest |  0.9569   |  0.9569   |
+| KNN | 0.8821 | 0.8811 |
+| SVM | 0.9501 | 0.9503 |
 
 ## 🏷️ Customer Segments Found
 | Cluster | Label |
